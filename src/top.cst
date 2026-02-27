@@ -330,6 +330,23 @@ IO_PORT "uart_rx" IO_TYPE=LVCMOS33 PULL_MODE=UP;
 // IO_LOC "ddr_dqs[1]" J5,K6;
 // IO_PORT "ddr_dqs[1]" IO_TYPE=SSTL15D PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
 
+// ========================== SD Card / SDIO ===================================
+// TF card slot on the Dock board (directly accessible: 4-bit SDIO mode)
+// IO_LOC "sd_clk" N10;
+// IO_PORT "sd_clk" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+// IO_LOC "sd_cmd" R14;
+// IO_PORT "sd_cmd" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+// IO_LOC "sd_dat[0]" M8;
+// IO_PORT "sd_dat[0]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+// IO_LOC "sd_dat[1]" M7;
+// IO_PORT "sd_dat[1]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+// IO_LOC "sd_dat[2]" M10;
+// IO_PORT "sd_dat[2]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+// IO_LOC "sd_dat[3]" N11;
+// IO_PORT "sd_dat[3]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+// IO_LOC "sd_det" D15;
+// IO_PORT "sd_det" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
 // ========================== Miscellaneous Dock Pins ==========================
 // Addressable LED data pin (directly accessible: WS2812 or SK9822 share T9 for data)
 // IO_LOC "ws2812_data" T9;

@@ -25,6 +25,7 @@ LED blink + UART TX demo for the **Sipeed Tang Primer 20K** with the **Dock** ex
 | USB ULPI | Commented | T15, K12, K13, K11, F10, + data bus |
 | Audio DAC (PT8211) | Commented | N15, P16, P15, R16 |
 | DDR3 (16-bit) | Commented | Full address/data/control bus |
+| SD Card / SDIO | Commented | N10, R14, M8, M7, M10, N11, D15 |
 | WS2812 / SK9822 | Commented | T9, P9 |
 
 Uncomment any section to use that peripheral. Bank voltages are correct:
